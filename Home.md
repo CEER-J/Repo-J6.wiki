@@ -34,6 +34,16 @@
 |5|Indication|LED Indication|Digital Display|Buzzer|Speaker|
 |6|Energy|Battery|Solar|||
 
+## Morpological Chart
+|Sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|-----|------------|-------|-------|-------|-------|
+|1|Clean and Uniform Cutting|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Blades.jpg" width = "100" length = "100" >|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Knive.jpg" width = "100" length = "200" >|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Wire%20Cutter%20.webp" width = "100" length = "100" >|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/saw.jpeg" width = "100" length = "100">|
+|2|Compartment|
+|3|Speed Regulation|
+|4|Transport|
+|5|Indication|
+|6|Energy|
+
 ## Selection of means for each concept
 |Sub-Functions|Concept 1|Concept 2|Concept 3|Concept 4|
 |-------------|---------|---------|---------|---------|
