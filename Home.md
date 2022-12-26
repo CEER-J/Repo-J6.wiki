@@ -47,7 +47,7 @@
 ## Selection of means for each concept
 |Sub-Functions|Concept 1|Concept 2|Concept 3|Concept 4|
 |-------------|---------|---------|---------|---------|
-|Clean and Uniform Cutting|Blades|Kinfe||plastic Wire cutter|Saw|
+|Clean and Uniform Cutting|Blades|Kinfe|plastic Wire cutter|Saw|
 |Compartment|Metal Box|Polythene Trash Bag|Plastic Box|Plastic Box|
 |Speed Regulation|Using IC|Using gears|Using electeic regulator|Using IC|
 |Transport|Conveyor Belt|Rotating Mover|Air Blower|Wheel System|
