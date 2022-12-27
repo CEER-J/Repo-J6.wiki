@@ -1,6 +1,6 @@
 # Automatic Cutting Machine 
 ## Project Objectives, Functions and Constraints 
-Question and answers
+# Question and answers
 |Sl.no|Question|Answer|Objective|Function|Constraint|
 |-----|--------|------|---------|--------|----------|
 |1|What kind of Machinne do you need ?|Automatic Cutting Machine for Farming|Yes|||
