@@ -3,9 +3,9 @@
 
 |Sl.no|Question|Answer|Objective|Function|Constraint|
 |-----|--------|------|---------|--------|----------|
-|1|What kind of Machinne do you need ?|Automatic Cutting Machine for Farming|Yes|||
+|1|What kind of Machine do you need ?|Automatic Cutting Machine for Farming|Yes|||
 |2|What is the Budget?|3500|||Yes|
-|3|What is the size and dimension of machine ?|1m * 1m * 1m|||Yes|
+|3|What is the size and the dimension of machine ?|1m * 1m * 1m|||Yes|
 |4|How should be the cutting Done?|The cutting should be clean and uniform||Yes||
 |5|What are the safety measures taken?|The blade should be placed safely in the machine.|Yes|||
 |6|Should there be any storage compartment? |There should be a container to store the cutted materials||Yes||
@@ -19,7 +19,7 @@
 |14|Indication|Battery Level indication||Yes||
 |15|Indication|Error Indication||Yes||
 |16|Indication|Cutting Progress indication||Yes||
-|17|Dispensing|Should be able to dispense waste properly||Yes||
+|17|Dispensing|Should be able to dispense the cutted grass properly||Yes||
 |18|Transport|Should be able to transport the cutted grass||Yes||
 
 ## Function Tree
@@ -30,7 +30,7 @@
 |-----|------------|-------|-------|-------|-------|
 |1|Clean and Uniform Cutting|Blades|Knife|Plastic wire Cutting|Saw|
 |2|Compartment|Metal Box|Polythene trash bag|Plastic Box||
-|3|Speed Regulation|Electric Regulator|IC|Using Gears|Using Belt Drives|
+|3|Speed Regulation|Electric Regulator| Using IC|Using Gears|Using Belt Drives|
 |4|Transport|Conveyor Belt|Rotating Motor|Air|Wheel System|
 |5|Indication|LED Indication|Digital Display|Buzzer|Speaker|
 |6|Energy|Battery|Solar|||
@@ -48,9 +48,9 @@
 ## Selection of means for each concept
 |Sub-Functions|Concept 1|Concept 2|Concept 3|Concept 4|
 |-------------|---------|---------|---------|---------|
-|Clean and Uniform Cutting|Blades|Kinfe|plastic Wire cutter|Saw|
+|Clean and Uniform Cutting|Blades|Knife|plastic Wire cutter|Saw|
 |Compartment|Metal Box|Polythene Trash Bag|Plastic Box|Plastic Box|
-|Speed Regulation|Using gears|Using electeic regulator|Using IC|
+|Speed Regulation|Using gears|Using IC|Using electric regulator|Using IC|
 |Transport|Conveyor Belt|Rotating Mover|Air Blower|Wheel System|
 |Indication|Digital Display|LED Indication|Buzzer|Speaker|
 |Energy|Battery|Battery|Solar|Solar|
