@@ -8,7 +8,7 @@
 |3|What is the size and dimension of machine ?|1m * 1m * 1m|||Yes|
 |4|How should be the cutting Done?|The cutting should be clean and uniform||Yes||
 |5|What are the safety measures taken?|The blade should be placed safely in the machine.|Yes|||
-|6|Should there be any storage compartment? |There should be a contariner to store the cutted materials||Yes||
+|6|Should there be any storage compartment? |There should be a container to store the cutted materials||Yes||
 |7|What kind of energy should the machine use ?|Electricity ||Yes||
 |8|How should be the usablity of the Machine?|Should be easy to use for the farmers||Yes||
 |9|Mobility?|Should be portable to transport||Yes||
@@ -19,8 +19,8 @@
 |14|Indication|Battery Level indication||Yes||
 |15|Indication|Error Indication||Yes||
 |16|Indication|Cutting Progress indication||Yes||
-|17|Dispencing|Should be able to dispense waste properly||Yes||
-|18|Transport|Should be able to transpot cutted the grass||Yes||
+|17|Dispensing|Should be able to dispense waste properly||Yes||
+|18|Transport|Should be able to transport the cutted grass||Yes||
 
 ## Function Tree
 <img src="https://github.com/aarya7759/AutomaticCuttingMachine/blob/main/Automatic%20Cutting%20Machine%20function%20flowchart.png">
@@ -50,7 +50,7 @@
 |-------------|---------|---------|---------|---------|
 |Clean and Uniform Cutting|Blades|Kinfe|plastic Wire cutter|Saw|
 |Compartment|Metal Box|Polythene Trash Bag|Plastic Box|Plastic Box|
-|Speed Regulation|Using IC|Using gears|Using electeic regulator|Using IC|
+|Speed Regulation|Using gears|Using electeic regulator|Using IC|
 |Transport|Conveyor Belt|Rotating Mover|Air Blower|Wheel System|
 |Indication|Digital Display|LED Indication|Buzzer|Speaker|
 |Energy|Battery|Battery|Solar|Solar|
