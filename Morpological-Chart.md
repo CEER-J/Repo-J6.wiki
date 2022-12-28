@@ -8,7 +8,7 @@
 |5|Indication|LED Indication|Digital Display|Buzzer|Speaker|
 |6|Energy|Battery|Solar|||
 
-## Morpological Chart
+## Morpological Chart with photos
 |Sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
 |1|Clean and Uniform Cutting|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Blades.jpg" width = "100" length = "100" >|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Knive.jpg" width = "100" length = "200" >|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Wire%20Cutter%20.webp" width = "100" length = "100" >|<img src = "https://github.com/CEER-J/Repo-J6/blob/main/saw.jpeg" width = "100" length = "100">|
