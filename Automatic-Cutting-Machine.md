@@ -12,15 +12,15 @@
 |7|What kind of energy should the machine use ?|Electricity ||Yes||
 |8|How should be the usablity of the Machine?|Should be easy to use for the farmers||Yes||
 |9|Mobility?|Should be portable to transport||Yes||
-|10|What should be the weight?|Should be light weight so that it is easy to caary.||Yes||
+|10|What should be the weight?|Should be light weight so that it is easy to carry.||Yes||
 |11|What should be the speed of cutting?|Should be able to regulate the speed of cutting||Yes||
 |12|Indication|Machine ON/OFF Status||Yes||
-|13|Repairability? |The parts should be eay to repair and replace.||Yes||
+|13|Repairability? |The parts should be easy to repair and replace.||Yes||
 |14|Indication|Battery Level indication||Yes||
 |15|Indication|Error Indication||Yes||
-|16|Indication|Cutting Progress indicatoin||Yes||
+|16|Indication|Cutting Progress indication||Yes||
 |17|Dispencing|Should be able to dispense waste properly||Yes||
-|18|Transport|Shoud be a proper transportation to carry the grass||Yes||
+|18|Transport|Should be able to transpot cutted the grass||Yes||
 
 ## Function Tree
 <img src="https://github.com/aarya7759/AutomaticCuttingMachine/blob/main/Automatic%20Cutting%20Machine%20function%20flowchart.png">
