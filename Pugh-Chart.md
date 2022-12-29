@@ -1,4 +1,4 @@
-## Objectives and Weights
+# Objectives and Weights
 |Objectives|Weight|
 |----------|------|
 |Safety|8|
@@ -11,7 +11,7 @@
 |Aesthetic|3|
 |Cost|6|
 
-## Pugh Chart
+# Pugh Chart
 |Design Objectives|Weights|Aarya|Sumit|Pooja|Tasmiya|
 |-----------------|-------|-----|-----|-----|-------|
 |Safety|8|Datum|+|+|+|
@@ -23,3 +23,22 @@
 |Energy|5|Datum|+|0|0|
 |Aesthetic|3|Datum|+|+|-|
 |Cost|6|Datum|+|-|0|
+
+# Designs
+
+## Sumit Fade 
+<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Sumit.heic" length = "250" width = "250">
+
+## Pooja Patil
+<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Pooja.heic" length = "250" width = "250">
+
+## Tasmiya Nadif
+<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Tasmiya.heic" length = "250" width = "250">
+
+## Aarya Ningaraddiyavar
+### Front View
+<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Aarya%20front.heic" length = "250" width = "250">
+
+### Side View 
+<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Aarya%20side.heic" length = "250" width = "250">
+
