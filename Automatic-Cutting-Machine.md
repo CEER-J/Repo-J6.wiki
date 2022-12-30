@@ -72,7 +72,7 @@
 |Design Objectives|Weights|Aarya|Sumit|Pooja|Tasmiya|
 |-----------------|-------|-----|-----|-----|-------|
 |Safety|8|Datum|+|+|+|
-|Ease of Use|6|Datum|-|-|+|
+|Easy of Use|6|Datum|-|-|+|
 |Portability|4|Datum|+|+|+|
 |Use of Standard Parts|6|Datum|0|0|0|
 |Maintenance|4|Datum|+|-|-|
