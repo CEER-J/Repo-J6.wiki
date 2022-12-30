@@ -19,8 +19,8 @@
 |Portability|4|||||
 |Use of Standard Parts|6|||||
 |Maintenance|4|||||
-|Space|3|Datum||||
-|Energy|5|Datum||||
+|Space|3|||||
+|Energy|5|||||
 |Aesthetic|3|||||
 |Cost|6|||||
 
