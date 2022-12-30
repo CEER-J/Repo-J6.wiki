@@ -33,19 +33,14 @@
 
 # Designs
 
-## Sumit Fade 
-<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Sumit.heic" length = "250" width = "250">
+## Sumit Fade
 
 ## Pooja Patil
-<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Pooja.heic" length = "250" width = "250">
 
 ## Tasmiya Nadif
-<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Tasmiya.heic" length = "250" width = "250">
 
 ## Aarya Ningaraddiyavar
 ### Front View
-<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Aarya%20front.heic" length = "250" width = "250">
 
 ### Side View 
-<img src = "https://github.com/CEER-J/Repo-J6/blob/main/Aarya%20side.heic" length = "250" width = "250">
 
