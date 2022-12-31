@@ -1,4 +1,4 @@
-# Automatic Cutting Machine 
+# Automatic Cutting Machine
 ## Project Objectives, Functions and Constraints 
 
 |Sl.no|Question|Answer|Objective|Function|Constraint|
