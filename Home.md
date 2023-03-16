@@ -1,2 +1,2 @@
 # Automatic Hay Cutting Machine for farmers
-## Mentor: Prof. Sadiq Pachapuri sir
+## Mentor: Prof. Sadiq Pachapuri
